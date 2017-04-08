@@ -1,11 +1,9 @@
-database name : dbtest 
+_database name : dbtest _
 
-การตั้งค่าเบื้องต้น (ทั้งหมดอยู่ในโฟล์เดอร์ application/config)
-
+**การตั้งค่าเบื้องต้น (ทั้งหมดอยู่ในโฟล์เดอร์ application/config)**
 database.php
 - 'database' => 'dbtest'  
 - 'dbdriver' => 'mysqli',
-
 config.php
 - $config['base_url'] = 'http://localhost:8888';  
   
